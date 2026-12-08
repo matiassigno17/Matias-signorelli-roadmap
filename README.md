@@ -1,7 +1,7 @@
-# Matias-signorelli-roadmap
-Estudiante de Mecatrónica | Desarrollo de software, robótica y automatización | Integración de hardware, software e inteligencia artificial.
-[README_1.md](https://github.com/user-attachments/files/36015274/README_1.md)
+[README_2.md](https://github.com/user-attachments/files/36015378/README_2.md)
 <div align="center">
+
+<img src="assets/banner.svg" alt="Matias Signorelli — Mecatrónica y programación" width="100%" />
 
 # MATIAS SIGNORELLI
 
